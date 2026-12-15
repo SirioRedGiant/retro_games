@@ -35,7 +35,7 @@ L'applicazione frontend (React 19 + Vite) è disponibile nel repository dedicato
 
 Il progetto è stato realizzato tramite workflow collaborativo su Git (branch dedicati e Pull Request):
 
-- **Sirio Ghiringhelli ([@SirioRedGiant](https://github.com/SirioRedGiant)) & Jasmin Hegic ([@MhZ9191](https://github.com/MhZ9191]) :** sviluppo backend Express, architettura REST API, progettazione e gestione database MySQL. Lato frontend, ho inoltre curato l'animazione della Hero, la componente visiva delle schede prodotto, gli easter egg della pagina *About Us*, la pagina 404 interattiva e il minigioco nel footer.
+- **Sirio Ghiringhelli ([@SirioRedGiant](https://github.com/SirioRedGiant)) & Jasmin Hegic ([@MhZ9191](https://github.com/MhZ9191)) :** sviluppo backend Express, architettura REST API, progettazione e gestione database MySQL. Lato frontend, ho inoltre curato l'animazione della Hero, la componente visiva delle schede prodotto, gli easter egg della pagina *About Us*, la pagina 404 interattiva e il minigioco nel footer.
 - **Michele Brignola ([@Michele-Brignola](https://github.com/Michele-Brignola)):** sviluppo frontend e integrazione completa (backend + frontend) del Game Assistant AI.
 - **Manuel Gozzi ([@GozziManuel](https://github.com/GozziManuel)):** sviluppo struttura e componenti frontend; **Jasmin Hegic** ha inoltre ottimizzato la logica di ricerca avanzata lato client.
 
